@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+*.tfplan
+
+# Private keys and credentials
+*.pem
+*.key
+.env
+credentials
+
+# Other files
+.DS_Store
