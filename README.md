@@ -33,14 +33,14 @@ The project provisions the following resources:
 
 ## **Project Implementation**
 
-1.Configured AWS CLI and Terraform.
-2.Created AWS infrastructure using Terraform configuration files.
-3.Provisioned a VPC, public subnet, Internet Gateway, route table and security group.
-4.Launched an EC2 instance running Amazon Linux 2023.
-5.Connected to the EC2 instance using SSH.
-6.Installed and configured Apache HTTP Server.
-7.Hosted a test webpage and verified access through a web browser.
-8.Destroyed the infrastructure using Terraform to avoid unnecessary AWS charges.
+- 1.Configured AWS CLI and Terraform.
+- 2.Created AWS infrastructure using Terraform configuration files.
+- 3.Provisioned a VPC, public subnet, Internet Gateway, route table and security group.
+- 4.Launched an EC2 instance running Amazon Linux 2023.
+- 5.Connected to the EC2 instance using SSH.
+- 6.Installed and configured Apache HTTP Server.
+- 7.Hosted a test webpage and verified access through a web browser.
+- 8.Destroyed the infrastructure using Terraform to avoid unnecessary AWS charges.
 
 
 
