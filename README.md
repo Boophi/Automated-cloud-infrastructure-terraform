@@ -1,12 +1,12 @@
 # Automated Cloud Infrastructure Deployment Using Terraform
 
-## Overview:
+## Overview
 The project demonstrates how to automate **AWS cloud infrastructure provisioning** using **Terraform**.
 Instead of manually creating cloud resources through the AWS Console, here Terraform is used to define and deploy the infrastructure.
 
 
 
-## **Technologies Used:**
+## **Technologies Used**
 
 - Amazon Web Services (AWS)
 - Terraform
@@ -44,7 +44,7 @@ The project provisions the following resources:
 
 
 
-## Architecture:
+## Architecture
 
                  Internet
                     |
@@ -68,7 +68,7 @@ The project provisions the following resources:
 
 
 
-## Cleanup:
+## Cleanup
 
 AWS resources were destroyed using terraform destroy after testing to prevent unnecessary resource charges.
 
