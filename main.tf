@@ -68,7 +68,7 @@ resource "aws_security_group" "web_sg" {
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
-    cidr_blocks = ["106.192.161.55/32"]
+    cidr_blocks = ["YOUR_PUBLIC_IP/32"]
   }
 
   egress {
