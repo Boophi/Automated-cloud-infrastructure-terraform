@@ -70,10 +70,17 @@ The project provisions the following resources:
 
 ## Cleanup
 
-AWS resources were destroyed using terraform destroy after testing to prevent unnecessary resource charges.
-
-
 AWS resources were destroyed using **Terraform Destroy** after testing to prevent unnecessary resource charges.
+
+
+
+## Project Screenshots
+
+### AWS EC2 Instance Running
+![EC2 Instance](aws-ec2-instance-running.png)
+
+### Apache Web Server Running
+![Apache Web Server](apache-web-server-running.png)
 
 ## Author
 
