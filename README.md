@@ -77,7 +77,7 @@ AWS resources were destroyed using **Terraform Destroy** after testing to preven
 ## Project Screenshots
 
 ### AWS EC2 Instance Running
-![EC2 Instance](aws-ec2-instance-running.png)
+![EC2 Instance](ec2-instance-running.png)
 
 ### Apache Web Server Running
 ![Apache Web Server](apache-web-server-running.png)
